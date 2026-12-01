@@ -71,10 +71,26 @@
         </form>
       </div>
     </section>
+    <dialog class="thanks" id="thanks" aria-labelledby="thanks-title" aria-describedby="thanks-text">
+      <p class="thanks__icon" aria-hidden="true">&#10003;</p>
+      <h2 class="thanks__title" id="thanks-title">Thank you!</h2>
+      <p class="thanks__text" id="thanks-text">Your question or request is ready. Your email app should open so you can press Send. We will reply to the email address you gave us.</p>
+      <form method="dialog">
+        <button class="button" type="submit">Close</button>
+      </form>
+    </dialog>
   </main>
   <hr class="divider">
   <footer class="site-footer">
     <p class="site-footer__copy"> 2026 Pickleball Fun. All rights reserved.</p>
   </footer>
+  <script>
+    var form = document.querySelector(".form");
+    var thanks = document.getElementById("thanks");
+    if (form && thanks && typeof thanks.showModal === "function") {
+      form.addEventListener("submit", function () { thanks.showModal(); });
+      thanks.addEventListener("close", function () { form.reset(); });
+    }
+  </script>
 </body>
 </html>
