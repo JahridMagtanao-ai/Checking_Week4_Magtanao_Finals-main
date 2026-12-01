@@ -2,7 +2,7 @@
 
 **Student:** Magtanao
 **Project:** Pickleball Fun: A Simple Website for Pickleball Beginners
-**Live site:** https://jahridmagtanao-ai.github.io/Checking_Week4_Magtanao_Finals/index.html
+**Live site:** https://jahridmagtanao-ai.github.io/Checking_Week4_Magtanao_Finals-main
 **Pages:** `index.html` (Home), `about.html` (About), `services.html` (Rules), `media.html` (Gallery), `contact.html` (Ask Us)
 
 
@@ -21,8 +21,7 @@
 
 ---
 
-## 2. Design Token System (Exam Criteria: 12 pts)
-
+## 2. Design Token System 
 * **Color Palette:** declared in `:root` at the top of `css/style.css`.
   * **Brand:** `--color-primary` `#177a42` (court green), `--color-primary-dark` `#12633a`, `--color-primary-light` `#e6f4ec`, `--color-accent` `#f5d90a` (pickleball yellow), `--color-accent-dark` `#d4ba00`.
   * **Surface:** `--color-bg` `#ffffff`, `--color-surface` `#ffffff`, `--color-surface-alt` `#f6faf7`, `--color-surface-dark` `#12633a` (header, footer, table head), `--color-border` `#cfe3d6`, `--color-border-input` `#6b7f73`, `--color-overlay` (the gallery pop-up backdrop).
@@ -40,7 +39,7 @@
 
 ---
 
-## 3. Responsive Fluidity (Exam Criteria: 12 pts)
+## 3. Responsive Fluidity 
 
 My layout is mostly **intrinsic**: Grid tracks use `minmax()` with `auto-fit`, text sizes use `clamp()`, and the content column is capped by `--size-container`. Because of that, most of the page adapts continuously and only two breakpoints are needed. `36rem` (576px) and `48rem` (768px) mark the two points where my content actually needs a different structure, not device names.
 
@@ -51,7 +50,7 @@ My layout is mostly **intrinsic**: Grid tracks use `minmax()` with `auto-fit`, t
 
 ---
 
-## 4. Accessibility & Performance (Exam Criteria: 12 pts)
+## 4. Accessibility & Performance 
 
 * **Lighthouse Score:** **100/100 Accessibility** on the live GitHub Pages URL (the same run scored Performance 100, Best Practices 96 and SEO 100).
 * **Compliance:**
@@ -75,7 +74,7 @@ My layout is mostly **intrinsic**: Grid tracks use `minmax()` with `auto-fit`, t
 
 ---
 
-## 5. BEM Component Index (Exam Criteria: 12 pts)
+## 5. BEM Component Index 
 
 Classes follow `block__element--modifier`.
 
