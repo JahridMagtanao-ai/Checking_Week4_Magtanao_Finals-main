@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ask a question or send a request to Pickleball Fun.">
+  <title>Ask Us | Pickleball Fun</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <a class="site-header__logo" href="index.html">Pickleball Fun</a>
+    <nav class="site-nav" aria-label="Primary">
+      <ul class="site-nav__list">
+        <li><a class="site-nav__link" href="index.html">Home</a></li>
+        <li><a class="site-nav__link" href="about.html">About</a></li>
+        <li><a class="site-nav__link" href="services.html">Rules</a></li>
+        <li><a class="site-nav__link" href="media.html">Gallery</a></li>
+        <li><a class="site-nav__link site-nav__link--cta site-nav__link--active" href="contact.html" aria-current="page">Ask Us</a></li>
+      </ul>
+    </nav>
+  </header>
+  <hr class="divider">
+  <main class="page__main" id="main" tabindex="-1">
+    <section class="section" aria-labelledby="ask-title">
+      <div class="contact">
+        <div class="contact__info">
+          <h1 id="ask-title">Ask Us</h1>
+          <p>Stuck on a rule? Not sure what to buy? Want to join a game? Ask us a question or send us a request and we will reply by email.</p>
+          <ul class="contact__list">
+            <li><strong>Ask a Question:</strong> rules, equipment, how to start.</li>
+            <li><strong>Make a Request:</strong> a beginner session, a new topic, or more photos.</li>
+            <li><strong>Where we play:</strong> Your school gym or court</li>
+            <li><strong>Play times:</strong> Saturdays, 8:00 AM - 10:00 AM</li>
+          </ul>
+        </div>
+        <form class="form" action="mailto:yourname@example.com?subject=Pickleball%20Fun%20-%20Question%20or%20Request" method="post" enctype="text/plain">
+          <fieldset class="form__group">
+            <legend class="form__legend">I want to...</legend>
+            <input class="form__radio" type="radio" id="type-question" name="type" value="Question" checked>
+            <label class="form__choice" for="type-question">Ask a Question</label>
+            <input class="form__radio" type="radio" id="type-request" name="type" value="Request">
+            <label class="form__choice" for="type-request">Make a Request</label>
+          </fieldset>
+          <label class="form__label" for="topic">Topic</label>
+          <select class="form__field" id="topic" name="topic">
+            <option>Rules of the game</option>
+            <option>Equipment</option>
+            <option>Where and when to play</option>
+            <option>Beginner session or lessons</option>
+            <option>Website topic or photo</option>
+            <option>Something else</option>
+          </select>
+          <div class="form__row">
+            <div class="form__col">
+          <label class="form__label" for="name">Your name (required)</label>
+          <input class="form__field" type="text" id="name" name="name" autocomplete="name" placeholder="Juan Dela Cruz" required minlength="3" aria-describedby="name-hint">
+          <p class="form__hint" id="name-hint">At least 3 characters.</p>
+            </div>
+            <div class="form__col">
+          <label class="form__label" for="email">Your email (required)</label>
+          <input class="form__field" type="email" id="email" name="email" autocomplete="email" placeholder="you@example.com" required aria-describedby="email-hint">
+          <p class="form__hint" id="email-hint">We reply to this address.</p>
+            </div>
+          </div>
+          <label class="form__label" for="message">Your question or request (required)</label>
+          <textarea class="form__field form__field--area" id="message" name="message" rows="3" required minlength="10" placeholder="Type your question or request here" aria-describedby="message-hint"></textarea>
+          <p class="form__hint" id="message-hint">At least 10 characters. Sending opens your email app.</p>
+          <button class="button" type="submit">Send</button>
+        </form>
+      </div>
+    </section>
+  </main>
+  <hr class="divider">
+  <footer class="site-footer">
+    <p class="site-footer__copy"> 2026 Pickleball Fun. All rights reserved.</p>
+  </footer>
+</body>
+</html>
